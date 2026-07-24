@@ -1,4 +1,4 @@
-# HeadlessSample
+# Headless_Test
 
 This ASP.NET Core app demonstrates the core idea behind Dynamics 365 headless commerce.
 
